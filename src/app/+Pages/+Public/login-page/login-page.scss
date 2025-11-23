@@ -1,0 +1,17 @@
+:host{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+.login{
+    width: 230px;
+    background-color: white;
+    padding: 2em;
+    border: 2px solid rgb(145, 115, 71);
+    box-shadow: 0 0 1.5em rgb(66, 48, 27);
+    border-radius: 1em;
+    div{
+        margin: 0.8em 0;
+    }
+}
