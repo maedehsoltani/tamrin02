@@ -13,5 +13,32 @@
     border-radius: 1em;
     div{
         margin: 0.8em 0;
+        input[type=text],input[type=password]{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.4em;
+        }
     }
+    label:not(:last-child){
+        display: block;
+    }
+    button{
+        width: 100%;
+        background-color: rgb(145, 115, 71);
+        border: 2px solid rgb(66, 48, 27);
+        border:2px;
+        border-radius: 0.3em;
+    }
+    input:focus{
+        outline-color: rgb(145, 115, 71);
+    }
+    
+}
+.message{
+background-color: rgb(231, 115, 115);
+color: black;
+text-align: center;
+font-size: 0.2em;
+padding: 0.3em;
+border-radius: 0.3em;
 }
